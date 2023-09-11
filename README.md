@@ -7,7 +7,6 @@
 >
 > ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
 
-
 #### 目录结构
  - 1.全套精讲视频（2023年5月+2022年5月+2021年）
  - 2.历年真题（23年5月-2005）
