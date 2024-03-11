@@ -3,16 +3,24 @@
 #### 介绍
 目前全网最全面的2024年 网络工程师 （软考中级）备考资源库。
 
-> 注意：获取更多在线视频资料和大文件无法上传GitHub，请关注公众号「**CTO说**」。关注后回复  『网络工程师』，免费领取2024年最新最全的网络工程师备考视频资料
->
-> ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
+#### 重要通知
+>  **该项目从2020年免费维护至今，共计帮助三万多人考试。 但是最近收到群友反馈网上存在大量贩卖本仓库免费资源获取利益。**
+>   **为了提供更优质的服务，我们决定从2024年3月10日起，将不再在公众号上免费分享资料。如果您需要最新的全套资料，[ 请点击获取最新全套资料 👈  ](https://91ke.cn/)。**  
 
+
+#### 软考最新题库（众网友推荐）
 > **PC版免费刷题软件：**
 https://ruankaodaren.com
 
-> **24年5月份最新题库、全部免费、无广告刷题小程序，欢迎微信扫码练习！！！**
+
+> **24年最新题库、全部免费、无广告刷题小程序，欢迎微信扫码练习！！！**
 >
-> ![软考达人](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/ruankao/share/%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88-gitee.png?x-oss-process=image/resize,w_258,h_258,limit_0)
+> ![软考达人](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/ruankao/share/%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%E5%B8%88-gitee.png?x-oss-process=image/resize,w_258,h_258,limit_0)
+
+#### 公众号
+> 了解更多软考考试咨询，请关注公众号「**CTO说**」。
+>
+> ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
 
 
 #### 目录结构
