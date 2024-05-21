@@ -1,6 +1,7 @@
-> 注意：获取在线视频资料，请关注公众号「**CTO说**」。
->关注后回复  『网络工程』，免费领取2024年最新最全的网络工程备考视频资料
-> ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
+#### 资料说明
+> 注意：超过了100MB的资料，Git放不下了，请到公众号后台回复【科目名】获取！
+
+![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
 
 -  2023年11月（更新完毕）
 -  2024年5月【持续更新中】（5月9号更新）
