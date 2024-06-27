@@ -20,15 +20,10 @@
 >
 >![软考达人](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/ruankao/share/%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E5%B8%88-github.png?x-oss-process=image/resize,w_258,h_258,limit_0)
 
-#### 公众号
-> 获取最新软考备考资料。请关注公众号「**CTO说**」。
->
-> ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
-
 
 #### 目录结构
- - 1.全套精讲视频（2024年5月）
- - 2.历年真题（2005-2023年）+真题视频解析
+ - 1.全套精讲视频（2024年11月）
+ - 2.历年真题（2005-2024年5月）+真题视频解析
  - 4.教辅资料
  - 5.模拟题+练习题
  - 6.实验课程+虚拟机+模拟器
@@ -42,6 +37,7 @@
 
 ##### 历年真题
  - 2024年上半年
+ - 2023年下半年
  - 2023年上半年
  - 2022年下半年
  - 2022年上半年
