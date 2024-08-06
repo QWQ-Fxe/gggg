@@ -9,6 +9,6 @@
 
 ![公众号二维码](https://chaidingoss.oss-cn-hangzhou.aliyuncs.com/qrcode.jpg)
 
--  2023年11月（更新完毕）
--  2024年5月【持续更新中】（5月9号更新）
+-  2024年5月（更新完毕）
+-  2024年11月【持续更新中】（8月6号更新）
 
